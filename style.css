@@ -1,0 +1,836 @@
+
+/* =================================
+   AQUAPULSE - BASIC WEBSITE STYLING
+================================= */
+
+body {
+    background-color: #071426;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    color: #38BDF8;
+    font-size: 25px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #38BDF8;
+}
+
+.nav-btn {
+    background-color: #38BDF8;
+    color: #071426;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 60px;
+    min-height: 550px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.tagline {
+    color: #38BDF8;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 52px;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #38BDF8;
+}
+
+.hero p {
+    color: #CBD5E1;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.hero-content button {
+    background-color: #38BDF8;
+    color: #071426;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.hero-content button:hover,
+.nav-btn:hover {
+    background-color: #0EA5E9;
+}
+
+/* =================================
+   HERO PRODUCT IMAGE
+================================= */
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        padding: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+        gap: 30px;
+        min-height: auto;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-image img {
+        max-width: 300px;
+    }
+}
+
+/* =================================
+   EXTRA MOBILE OPTIMIZATION
+================================= */
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Logo */
+    .logo {
+        font-size: 23px;
+    }
+
+    /* Navigation links */
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .nav-btn {
+        width: 100%;
+        max-width: 180px;
+    }
+
+    /* Hero content */
+    .hero {
+        padding: 35px 18px;
+        gap: 25px;
+    }
+
+    .tagline {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    /* Hero button */
+    .hero-content button {
+        width: 100%;
+        max-width: 230px;
+    }
+
+    /* Product image */
+    .hero-image img {
+        width: 100%;
+        max-width: 260px;
+        border-radius: 16px;
+    }
+}
+
+/* Tablet optimization */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .navbar {
+        padding: 20px 30px;
+    }
+
+    .hero {
+        padding: 50px 35px;
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-image img {
+        max-width: 320px;
+    }
+}
+
+/* Final Mobile Spacing Improvements */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        gap: 14px;
+        padding: 18px 15px;
+    }
+
+    .hero {
+        padding-top: 25px;
+        padding-bottom: 35px;
+        gap: 22px;
+    }
+
+    .hero-image img {
+        max-width: 240px;
+    }
+
+    .nav-links {
+        row-gap: 12px;
+    }
+}
+
+/* =================================
+   FEATURES SECTION
+================================= */
+
+.features {
+    padding: 80px 50px;
+    text-align: center;
+    background-color: #0B1B30;
+}
+
+.features-heading h2 {
+    color: white;
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.features-heading p {
+    color: #CBD5E1;
+    font-size: 17px;
+}
+
+/* Feature Cards Container */
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+/* Individual Cards */
+
+.feature-card {
+    flex: 1;
+    max-width: 320px;
+    padding: 35px 25px;
+    background-color: #122941;
+    border: 1px solid #23415D;
+    border-radius: 18px;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    border-color: #38BDF8;
+}
+
+.feature-icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    color: #38BDF8;
+    font-size: 21px;
+}
+
+.feature-card p {
+    color: #CBD5E1;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Mobile Features */
+
+@media (max-width: 768px) {
+
+    .features {
+        padding: 55px 20px;
+    }
+
+    .features-heading h2 {
+        font-size: 28px;
+    }
+
+    .features-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .feature-card {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+    }
+}
+
+/* =================================
+   PRICING SECTION
+================================= */
+
+.pricing {
+    padding: 80px 50px;
+    text-align: center;
+    background-color: #071426;
+}
+
+.pricing-heading h2 {
+    color: white;
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.pricing-heading p {
+    color: #CBD5E1;
+    font-size: 17px;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.price-card {
+    flex: 1;
+    max-width: 320px;
+    padding: 35px 25px;
+    background-color: #122941;
+    border: 1px solid #23415D;
+    border-radius: 18px;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.price-card:hover {
+    transform: translateY(-8px);
+    border-color: #38BDF8;
+}
+
+.price-card h3 {
+    color: white;
+    font-size: 24px;
+}
+
+.price-card h2 {
+    color: #38BDF8;
+    font-size: 36px;
+}
+
+.price-card p {
+    color: #CBD5E1;
+    font-size: 15px;
+}
+
+.price-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.price-card li {
+    color: white;
+    padding: 10px 0;
+    border-bottom: 1px solid #23415D;
+}
+
+.price-card button {
+    width: 100%;
+    padding: 13px;
+    background-color: #38BDF8;
+    color: #071426;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.price-card button:hover {
+    background-color: #0EA5E9;
+}
+
+/* Highlight Pro Plan */
+
+.price-card.popular {
+    border: 2px solid #38BDF8;
+}
+
+.popular-tag {
+    display: inline-block;
+    background-color: #38BDF8;
+    color: #071426;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Mobile Pricing */
+
+@media (max-width: 768px) {
+
+    .pricing {
+        padding: 55px 20px;
+    }
+
+    .pricing-heading h2 {
+        font-size: 28px;
+    }
+
+    .pricing-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .price-card {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+    }
+}
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #0B1B30;
+}
+
+.contact-heading h2 {
+    color: white;
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.contact-heading p {
+    color: #CBD5E1;
+    font-size: 17px;
+}
+
+.contact-form {
+    max-width: 550px;
+    margin: 40px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    background-color: #122941;
+    border: 1px solid #23415D;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #38BDF8;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 15px;
+    background-color: #38BDF8;
+    color: #071426;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.contact-form button:hover {
+    background-color: #0EA5E9;
+}
+
+/* Mobile Contact */
+
+@media (max-width: 768px) {
+
+    .contact {
+        padding: 55px 20px;
+    }
+
+    .contact-heading h2 {
+        font-size: 28px;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+}
+
+/* =================================
+   FOOTER SECTION
+================================= */
+
+.footer {
+    background-color: #050F1D;
+    padding: 45px 20px 20px;
+    text-align: center;
+}
+
+.footer-content .logo {
+    color: #38BDF8;
+    font-size: 28px;
+}
+
+.footer-content p {
+    color: #CBD5E1;
+    font-size: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.footer-links a:hover {
+    color: #38BDF8;
+}
+
+.footer-bottom {
+    border-top: 1px solid #23415D;
+    padding-top: 15px;
+    margin-top: 25px;
+}
+
+.footer-bottom p {
+    color: #94A3B8;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .footer-links {
+        gap: 18px;
+    }
+
+    .footer-links a {
+        font-size: 13px;
+    }
+}
+.nav-btn,
+.hero-btn {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.hero-btn {
+    background: #38BDF8;
+    color: #071426;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #0EA5E9;
+    transform: translateY(-3px);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #38BDF8;
+    color: #071426;
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background: #0EA5E9;
+    transform: translateY(-4px);
+}
+/* Mobile Horizontal Features and Pricing */
+
+/* Show all 3 Feature and Pricing cards together on mobile */
+
+@media (max-width: 480px) {
+
+    /* Features - 3 cards in one row */
+    .features-container {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px;
+        overflow: visible;
+        padding: 10px;
+    }
+
+    .feature-card {
+        width: 100%;
+        min-width: 0;
+        flex: initial;
+        padding: 12px 5px;
+        text-align: center;
+        scroll-snap-align: none;
+    }
+
+    .feature-card h3 {
+        font-size: 11px;
+        line-height: 1.3;
+    }
+
+    .feature-card p {
+        font-size: 9px;
+        line-height: 1.4;
+    }
+
+    .feature-icon {
+        font-size: 22px;
+    }
+
+    /* Pricing - 3 cards in one row */
+    .pricing-container {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px;
+        overflow: visible;
+        padding: 10px;
+    }
+
+    .price-card {
+        width: 100%;
+        min-width: 0;
+        flex: initial;
+        padding: 12px 5px;
+        text-align: center;
+        scroll-snap-align: none;
+    }
+
+    .price-card h3 {
+        font-size: 13px;
+    }
+
+    .price-card h2 {
+        font-size: 17px;
+    }
+
+    .price-card p,
+    .price-card li {
+        font-size: 9px;
+        line-height: 1.4;
+    }
+
+    .price-card button {
+        width: 100%;
+        padding: 8px 2px;
+        font-size: 9px;
+    }
+
+    .popular-tag {
+        font-size: 7px;
+        padding: 5px 3px;
+    }
+}
+
+/* AQUAPULSE - Three cards in one row on mobile */
+
+@media screen and (max-width: 480px) {
+
+    .features-container,
+    .pricing-container {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 6px !important;
+        width: 100% !important;
+        padding: 10px 5px !important;
+        box-sizing: border-box !important;
+        overflow: visible !important;
+    }
+
+    .feature-card,
+    .price-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        flex: none !important;
+        margin: 0 !important;
+        padding: 10px 4px !important;
+        box-sizing: border-box !important;
+    }
+
+    .feature-card h3 {
+        font-size: 10px !important;
+        overflow-wrap: anywhere;
+    }
+
+    .feature-card p {
+        font-size: 9px !important;
+        overflow-wrap: anywhere;
+    }
+
+    .feature-icon {
+        font-size: 20px !important;
+    }
+
+    .price-card h3 {
+        font-size: 12px !important;
+        overflow-wrap: anywhere;
+    }
+
+    .price-card h2 {
+        font-size: 14px !important;
+    }
+
+    .price-card p,
+    .price-card li {
+        font-size: 9px !important;
+        overflow-wrap: anywhere;
+    }
+
+    .price-card ul {
+        padding-left: 10px;
+    }
+
+    .price-card button {
+        width: 100% !important;
+        font-size: 8px !important;
+        padding: 8px 2px !important;
+    }
+
+    .popular-tag {
+        font-size: 7px !important;
+        padding: 4px 2px !important;
+    }
+}
